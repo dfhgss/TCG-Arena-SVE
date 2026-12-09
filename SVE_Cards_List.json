@@ -194,14 +194,14 @@
         "face": {
             "front": {
                 "name": "Cucouroux, Green Gunsmith (Evolved)",
-                "type": "Follower",
+                "type": "Evolve Deck",
                 "cost": 2,
                 "image": "https://dfhgss.github.io/TCG-Arena-SVE/CP05 TEMP 1/CP05-010.jpg",
                 "isHorizontal": false
             }
         },
         "name": "Cucouroux, Green Gunsmith (Evolved)",
-        "type": "Follower",
+        "type": "Evolve Deck",
         "cost": 2,
         "Class": [
             "Forestcraft"
